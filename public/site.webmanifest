@@ -1,0 +1,14 @@
+{
+  "name": "SkillSignature",
+  "short_name": "SkillSig",
+  "description": "The verified developer portfolio platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6366f1",
+  "icons": [
+    { "src": "/favicon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "/apple-touch-icon.png", "type": "image/png", "sizes": "180x180" }
+  ],
+  "categories": ["productivity", "developer tools"]
+}

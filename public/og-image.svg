@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="lg" x1="0" y1="0" x2="88" y2="88" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#4338ca"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- Circles decoration -->
+  <circle cx="600" cy="315" r="320" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+  <circle cx="600" cy="315" r="440" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+  <circle cx="100" cy="100" r="200" fill="rgba(99,102,241,0.15)" filter="blur(60px)"/>
+  <circle cx="1100" cy="530" r="200" fill="rgba(99,102,241,0.10)" filter="blur(60px)"/>
+  <!-- Logo icon -->
+  <rect x="100" y="220" width="88" height="88" rx="22" fill="url(#lg)"/>
+  <path d="M114 251C114 245.5 118.5 241 124 241H152C157.5 241 162 245.5 162 251C162 256.5 157.5 261 152 261H124C118.5 261 114 265.5 114 271C114 276.5 118.5 281 124 281H154" stroke="white" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M144 271L149 276L162 263" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Title -->
+  <text x="210" y="269" font-family="system-ui, sans-serif" font-size="52" font-weight="800" fill="white" letter-spacing="-1">Skill</text>
+  <text x="354" y="269" font-family="system-ui, sans-serif" font-size="52" font-weight="800" fill="#818cf8" letter-spacing="-1">Signature</text>
+  <!-- Tagline -->
+  <text x="100" y="360" font-family="system-ui, sans-serif" font-size="26" fill="rgba(255,255,255,0.7)" font-weight="400">The verified developer portfolio platform</text>
+  <!-- Stats -->
+  <rect x="100" y="420" width="220" height="80" rx="16" fill="rgba(255,255,255,0.08)"/>
+  <text x="210" y="455" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="white" text-anchor="middle">10k+</text>
+  <text x="210" y="480" font-family="system-ui, sans-serif" font-size="13" fill="rgba(255,255,255,0.5)" text-anchor="middle">Developers</text>
+
+  <rect x="340" y="420" width="220" height="80" rx="16" fill="rgba(255,255,255,0.08)"/>
+  <text x="450" y="455" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="white" text-anchor="middle">50k+</text>
+  <text x="450" y="480" font-family="system-ui, sans-serif" font-size="13" fill="rgba(255,255,255,0.5)" text-anchor="middle">Projects</text>
+
+  <rect x="580" y="420" width="220" height="80" rx="16" fill="rgba(255,255,255,0.08)"/>
+  <text x="690" y="455" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="white" text-anchor="middle">Free</text>
+  <text x="690" y="480" font-family="system-ui, sans-serif" font-size="13" fill="rgba(255,255,255,0.5)" text-anchor="middle">To Join</text>
+  <!-- URL -->
+  <text x="1100" y="555" font-family="system-ui, sans-serif" font-size="18" fill="rgba(255,255,255,0.4)" text-anchor="end">skillsignature.dev</text>
+</svg>

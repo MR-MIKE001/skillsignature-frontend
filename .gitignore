@@ -1,0 +1,85 @@
+# ── Dependencies ───────────────────────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# ── Next.js build output ───────────────────────────────────────────────────────
+.next/
+out/
+build/
+dist/
+
+# ── Environment & Secrets — NEVER commit these ────────────────────────────────
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+.env.staging
+
+# ── Vercel ─────────────────────────────────────────────────────────────────────
+.vercel
+
+# ── TypeScript ─────────────────────────────────────────────────────────────────
+*.tsbuildinfo
+next-env.d.ts
+
+# ── Testing ────────────────────────────────────────────────────────────────────
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+playwright/.cache/
+
+# ── Logs ───────────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+
+# ── Cache ──────────────────────────────────────────────────────────────────────
+.cache/
+.parcel-cache/
+.turbo/
+.eslintcache
+.stylelintcache
+
+# ── OS files ───────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.pem
+
+# ── Editor ─────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.vscodeignore
+
+# ── Package manager locks (keep only one) ─────────────────────────────────────
+# Uncomment the ones you are NOT using
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# ── Storybook ──────────────────────────────────────────────────────────────────
+storybook-static/
+.storybook/
+
+# ── PWA / Service workers ──────────────────────────────────────────────────────
+public/sw.js
+public/workbox-*.js
+public/worker-*.js
+public/sw.js.map
+
+# ── Misc ───────────────────────────────────────────────────────────────────────
+*.tgz
+.npmrc
+.env*.local
